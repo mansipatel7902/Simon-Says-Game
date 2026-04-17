@@ -1,0 +1,72 @@
+body{
+    text-align: center;
+    font-family: 'Courier New';
+    height: 100vh;
+    background-color: rgb(41, 40, 40);
+    color: aliceblue;
+}
+button{
+    height: 5rem;
+    width:5rem;
+    border-radius: 100%;
+    color: black;
+    font-family:'Arial Narrow Bold';
+    font-size: 1.5rem;
+    background-color: aliceblue;
+
+}
+.blocks{
+    justify-self: center;
+    gap: 0.75rem;
+    padding:0.5rem;
+    margin-top: 2.5rem;
+}
+.btn{
+    height: 7.5rem;
+    width: 7.75rem;
+    border: 3px solid black;
+    border-radius: 35%;
+    padding: 1rem;
+    margin: 0.5rem 0 0.5rem 0;
+}
+.blocks{
+    display: flex;
+    justify-content: center;
+}
+.pink{
+    border-top-left-radius: 100%;
+    background-color: rgb(234, 90, 114);
+}
+.green{
+    border-bottom-left-radius: 100%;
+    background-color: rgb(72, 226, 72);
+}
+.blue{
+    border-top-right-radius: 100%;
+    background-color: rgb(79, 79, 247);
+}
+.yellow{
+    border-bottom-right-radius: 100%;
+    background-color: rgb(245, 245, 91);
+}
+.green.flash{
+    box-shadow: 0 0 30px #2ecc71;
+}
+.pink.flash{
+    box-shadow: 0 0 30px #ff4d4d;
+}
+.blue.flash{
+    box-shadow: 0 0 30px #3498db;
+}
+.yellow.flash{
+    box-shadow: 0 0 30px #f1c40f;
+}
+.btn.flash{
+    transform: scale(1.03);
+}
+.btn.userflash{
+    transform: scale(1.03);
+}
+.bodycolor{
+    background-color: red;
+}
